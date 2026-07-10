@@ -12,7 +12,6 @@ This repository is about the WheelsBazaar dataset, which is an online used-car m
 | `wheels_bazaar.ipynb` | Analysis notebook, organized by buisness problem |
 | `car_details_v4.csv` | Raw Car Details dataset |
 | `data_dictionary.md` | Column-by-column description of the dataset |
-| `findings_summary.md` | Description of machine learning model that predicts fair market price of used cars |
 | `requirements.txt` | Python library versions needed to reproduce this work |
 
 ## Dataset
@@ -30,6 +29,3 @@ This repository is about the WheelsBazaar dataset, which is an online used-car m
 3. Open `wheels_bazaar.ipynb` in Jupyter or VS Code.
 4. Input the specific attributes for the used car
 5. Run all cells from top to bottom (**Restart Kernel + Run All**) and the output will be the fair market price for that used car with its specific attributes 
-
-## Summary of findings
-*(See `findings_summary.md` for the full write-up.)*
