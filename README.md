@@ -11,6 +11,7 @@ This repository is about the WheelsBazaar dataset, which is an online used-car m
 |---|---|
 | `wheels_bazaar.ipynb` | Analysis notebook, organized by buisness problem |
 | `car_details_v4.csv` | Raw Car Details dataset |
+| `car_details_cleaned.csv` | Cleaned Car Details dataset |
 | `data_dictionary.md` | Column-by-column description of the dataset |
 | `requirements.txt` | Python library versions needed to reproduce this work |
 
